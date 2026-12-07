@@ -1,0 +1,5 @@
+{"reason": "threshold must be between 0 and 50 °C", "status": "rejected", "threshold": 23, "version": 1}
+{"cooling": true, "status": "measured", "threshold": 23, "version": 1}
+{"status": "applied", "threshold": 25, "version": 2}
+{"cooling": false, "status": "measured", "threshold": 25, "version": 2}
+{"status": "unchanged", "threshold": 25, "version": 2}

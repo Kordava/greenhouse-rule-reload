@@ -1,0 +1,5 @@
+{"op":"reload","version":2,"threshold":80}
+{"op":"measure","temperature":24}
+{"op":"reload","version":2,"threshold":25}
+{"op":"measure","temperature":24}
+{"op":"reload","version":2,"threshold":25}
